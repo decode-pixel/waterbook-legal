@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delete Your Account — WaterBook</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #333; }
+    h1 { color: #004ac6; } h2 { color: #1e40af; margin-top: 32px; }
+    p, li { margin-bottom: 10px; } ul, ol { padding-left: 24px; }
+  </style>
+</head>
+<body>
+<h1>Delete Your WaterBook Account</h1>
+<p><strong>WaterBook</strong> is a business management app for water jar delivery suppliers in India. This page explains how to delete your account and what happens to your data, in accordance with India's <strong>Digital Personal Data Protection Act, 2023 (DPDP Act)</strong>.</p>
+<p><strong>Last updated:</strong> November 6, 2026.</p>
+
+<h2>Option 1: Delete from the app (recommended, immediate)</h2>
+<ol>
+  <li>Open WaterBook and log in as the account owner.</li>
+  <li>Go to <strong>Settings</strong> and find the <strong>Account</strong> section.</li>
+  <li>Tap <strong>Delete Account</strong>.</li>
+  <li>Read the warning. You are offered <strong>Download Data</strong> first — take it if you want a copy of your customer, delivery, payment and reminder records as CSV files before they are erased. You can also tap <strong>Skip</strong>.</li>
+  <li>Type <strong>DELETE</strong> in the confirmation box, then tap <strong>Delete Permanently</strong>.</li>
+</ol>
+<p>This permanently deletes your account immediately — there is no waiting period and no grace period for the in-app path. Only the account owner can do this; staff logins cannot delete the business account.</p>
+
+<h2>Option 2: Request deletion by email</h2>
+<p>If you can't access the app, email us at <a href="mailto:waterbook.support@gmail.com">waterbook.support@gmail.com</a> from the email address registered on your account, with the subject "Account Deletion Request". We verify your identity and delete your account within <strong>7 business days</strong>.</p>
+
+<h2>What gets deleted</h2>
+<ul>
+  <li>Your owner profile — name, email, phone, business details, UPI ID</li>
+  <li>Every customer record tied to your account — name, phone, address, jar price</li>
+  <li>All delivery, billing, and payment/collection records</li>
+  <li>Your subscription payment order history and any one-time password (OTP) verification records</li>
+  <li>Staff accounts, PIN logins, and route assignments linked to your business</li>
+  <li>Your uploaded profile photo</li>
+  <li>Your login credentials, active sessions, and staff members' login credentials</li>
+</ul>
+<p>This is a full server-side purge, not a soft delete — the account owner row and every table that references it (customers, deliveries, bills, payments, payment allocations, staff, routes, attendance, audit logs, notification and message queues) are removed, along with all authentication records for you and for any staff logins created under your business.</p>
+
+<h2>What's retained, and why</h2>
+<p>Your business data is not retained on our servers after account deletion completes. Anonymised, non-identifying aggregate statistics (e.g. total app usage counts) may be kept for product improvement, but these cannot be traced back to you or your business. Crash reports and anonymised usage analytics collected through Firebase (Google) are not linked to your business records and are retained by Firebase according to its standard retention period.</p>
+<p>Data stored only on your device (the offline local database) is removed when you uninstall the WaterBook app.</p>
+
+<h2>Retention timeline</h2>
+<ul>
+  <li><strong>In-app deletion:</strong> immediate — your data is gone from our servers as soon as the confirmation completes.</li>
+  <li><strong>Email request:</strong> completed within 7 business days of identity verification.</li>
+</ul>
+<p>Deletion is permanent and cannot be undone. There is no account recovery after deletion.</p>
+
+<h2>Questions</h2>
+<p>Contact our Data Protection &amp; Grievance Officer at <a href="mailto:waterbook.support@gmail.com">waterbook.support@gmail.com</a>. See our <a href="https://decode-pixel.github.io/waterbook-legal/privacy.html">Privacy Policy</a> for full details on data handling.</p>
+
+</body>
+</html>
